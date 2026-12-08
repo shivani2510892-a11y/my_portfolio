@@ -1,0 +1,17 @@
+# Daily rebuild so new repos are discovered and project info stays fresh.
+# Needs a Netlify build hook URL saved as the repository secret NETLIFY_BUILD_HOOK.
+name: Refresh projects
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK not set, skipping"; exit 0; fi
+          curl -fsS -X POST -d '{}' "$HOOK"

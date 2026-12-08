@@ -1,0 +1,44 @@
+{
+  "_readme": "Curated project list. Only repos listed in 'featured' or 'approved' appear on the site. New public repos are added to content/pending-review.json by `npm run discover` and stay hidden until you move them here. 'featured' order = constellation stars: [north-west, north-east, south].",
+  "githubUser": "shivani2510892-a11y",
+  "featured": ["MEDICINE-ACCESS", "where-did-my-money-go", "GUESS-NUMBER"],
+  "approved": [],
+  "excluded": ["my_portfolio"],
+  "overrides": {
+    "MEDICINE-ACCESS": {
+      "title": "SmartMed",
+      "tagline": "Medicine reminders for elderly patients, with a live caretaker dashboard.",
+      "summary": "A phone-first reminder app for elderly patients and the people who look after them. Patients get large, spoken reminders in their own language; caretakers add medicines from anywhere and see in real time whether each dose was taken, missed or mixed up.",
+      "stack": ["HTML", "CSS", "JavaScript", "Supabase Auth", "Postgres + Row Level Security", "Supabase Realtime", "Web Speech API", "Web NFC"],
+      "highlights": [
+        "Spoken reminders in 9 Indian and English languages",
+        "NFC sleeve scanning to confirm the right medicine",
+        "Accessibility modes for low vision, blindness and hearing loss",
+        "Caretaker-to-patient linking with per-user data isolation"
+      ],
+      "contribution": "Personal project on my own GitHub: designed and built end to end.",
+      "live": "https://shivani2510892-a11y.github.io/MEDICINE-ACCESS/"
+    },
+    "where-did-my-money-go": {
+      "title": "Where Did My Money Go?",
+      "tagline": "An expense tracker with an AI budgeting advisor.",
+      "summary": "A full-stack personal finance app for logging daily expenses, setting monthly category budgets and seeing where money goes. An AI advisor suggests budgeting changes based on real spending, with the Gemini API called from a server-side function so no key reaches the browser.",
+      "stack": ["React", "Vite", "CSS", "Supabase (Postgres, RLS, Auth, Edge Functions)", "Google Gemini API", "Vercel"],
+      "highlights": [
+        "Google OAuth and email sign-in with guided onboarding",
+        "Per-user data isolation with Row Level Security",
+        "AI advice generated server-side via a Supabase Edge Function"
+      ],
+      "contribution": "Personal project on my own GitHub: designed and built end to end.",
+      "live": "https://where-did-my-money-go-green.vercel.app"
+    },
+    "GUESS-NUMBER": {
+      "title": "Guess the Number",
+      "tagline": "A two-mode number game, including one where the computer guesses using binary search.",
+      "summary": "A small browser game with two modes: guess the computer's number, or let the computer find yours with binary search. Tracks attempts and guess history.",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "highlights": ["Binary search guessing mode", "Attempt counter and guess history"],
+      "contribution": "Personal project on my own GitHub."
+    }
+  }
+}
